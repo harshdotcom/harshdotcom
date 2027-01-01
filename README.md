@@ -20,7 +20,7 @@ Go and Python microservices handling **250K+** requests a day at **99.9%** uptim
 
 ## Things I made so you can learn this too
 
-Seven courses and a library. All free, all in the browser, no sign-up. Click any picture to start.
+Eight courses and a library. All free, all in the browser, no sign-up. Click any picture to start.
 
 <table>
 <tr>
@@ -37,7 +37,11 @@ Seven courses and a library. All free, all in the browser, no sign-up. Click any
 </tr>
 <tr>
 <td valign="top"><a href="https://harshdotcom.github.io/master-your-soft-skills/"><img src="assets/shots/soft.webp" width="100%" alt="Master Your Soft Skills home page"></a><br><b>Master Your Soft Skills</b> · <a href="https://github.com/harshdotcom/master-your-soft-skills">code</a><br>The part engineers skip. Every famous claim checked against its source. 100 lessons.</td>
-<td valign="top"><a href="https://harshdotcom.github.io/AI-Systems/"><img src="assets/shots/library.webp" width="100%" alt="The Central Library home page"></a><br><b>The Central Library</b> · <a href="https://github.com/harshdotcom/AI-Systems">code</a><br>Twenty books and 3,500 chapters for people who build systems.</td>
+<td valign="top"><a href="https://harshdotcom.github.io/think-in-boxes/"><img src="assets/shots/boxes.webp" width="100%" alt="Think in Boxes home page"></a><br><b>Think in Boxes</b> · <a href="https://github.com/harshdotcom/think-in-boxes">code</a><br>System design, high level, low level and AI, told by a lunch-box company that grows from one kitchen to ten cities. 186 lessons.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://harshdotcom.github.io/AI-Systems/"><img src="assets/shots/library.webp" width="100%" alt="The Central Library home page"></a></td>
+<td valign="middle"><b>The Central Library</b> · <a href="https://github.com/harshdotcom/AI-Systems">code</a><br>Twenty books and 3,500 chapters for people who build systems.</td>
 </tr>
 </table>
 
